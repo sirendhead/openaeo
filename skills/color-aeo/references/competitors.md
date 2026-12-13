@@ -38,7 +38,7 @@ Google AI Overviews and AI Mode start from Google's results, and ChatGPT's searc
 
 ## 5. The brand's profiles on the sites AI leans on
 
-Check G2, Capterra, GitHub, Crunchbase, LinkedIn, Wikipedia or Wikidata, Product Hunt and the package registry (npm, PyPI) for devtools. Some of these (often G2 and Capterra) block automated fetches: use your web search tool's excerpt of the page, or ask the user to open it and paste the description. For each:
+For a Color store, check Trustpilot, Sitejabber, Scamadviser, Google Business Profile, Facebook, Instagram, Pinterest, TikTok and Reddit mentions of the store. For a SaaS brand, check G2, Capterra, GitHub, Crunchbase, LinkedIn, Wikipedia or Wikidata, Product Hunt and the package registry (npm, PyPI) for devtools. Some of these (often G2 and Capterra) block automated fetches: use your web search tool's excerpt of the page, or ask the user to open it and paste the description. For each:
 
 - Copy the one-line description. Put them side by side. If they describe the brand differently (different category, different audience), models can blend it with another company or describe it vaguely.
 - Flag outdated prices, plans, features, integrations, logos and company facts.

@@ -22,6 +22,17 @@ The script takes up to N pages from the sitemap (pricing, blog, docs, comparison
 
 - **Feature limits as text.** On the pricing and plan-comparison pages, check that limits (seats, requests, storage) are written as text too, not only as icons or ticks in a table built by JavaScript.
 
+## Store pages (POD, manual)
+
+A Color store has no pricing or docs page; run the script with `--pricing /products/<handle>` so its price check reads a real product page. Then check these by hand on one product page, two collection or tag pages and the homepage (`curl -s <url>` shows the raw HTML most AI crawlers see):
+
+- **Product schema.** The product page's JSON-LD has `Product` with `name`, `image`, `description` and an `Offer` (`price`, `priceCurrency`, `availability`); `shippingDetails` and `hasMerchantReturnPolicy` if the store states them; `aggregateRating` only if real reviews are shown on the page. A price that is only in JavaScript can't be quoted.
+- **Product facts as text.** Material, sizes, print method, shipping time to the main market and the returns window are written on the product page or one click away, not only in images or a size-chart picture. These are what AI quotes when someone asks "is <store> good" or "how long does shipping take".
+- **Collection and tag pages have their own content.** Each one shows its own heading, a short intro and its own products in the raw HTML. A tag page that renders the homepage, or an empty listing until JavaScript runs, gives AI nothing to cite for that niche.
+- **Variant and filter URLs.** Colour, size and sort parameters canonical to the main product or collection URL, and filter pages either canonical or `noindex`; otherwise the signals for one page are split across thousands of URLs.
+- **Trust pages.** About, contact, shipping, returns and privacy pages exist, are indexable and name the business behind the store. AI uses them to answer "is this shop legit".
+- **Organization and WebSite schema** on the homepage, with the store's name, logo and `sameAs` links to its real social profiles.
+
 ## Manual checks
 
 - **Dead pages AI still cites.** From `results.json`, take every cited URL on the brand's own domain and check its status (`curl -sI <url>`). Redirect every 404 to the closest live page.

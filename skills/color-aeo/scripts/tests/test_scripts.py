@@ -88,13 +88,10 @@ with tempfile.TemporaryDirectory() as tmp:
     assert [r["recommended"] for r in d["answers"] if r["id"] == "p01"] == [["keystone auth", "lumen", "GATEHOUSE"]]
 print("score_answers fixture checks passed")
 
-# jam_handoff.py: 8
-assert "usage" in run(os.path.join(SCRIPTS, "jam_handoff.py"), "--help").stdout
-res = run(os.path.join(SCRIPTS, "jam_handoff.py"), AEO)
-onb = json.loads(res.stdout)["onboarding"]
-assert onb["locale"] == "uk-en"
-assert onb["competitors"][0] == {"name": "Keystone", "domain": "keystone.io", "aliases": ["Keystone Auth"]}
-assert onb["notConfusedWith"][0]["domain"] == "lumen.com"
-assert "bigger site" not in res.stderr  # gatehouse.co.uk is not a subdomain
-assert "unscored" in res.stderr and "alternatives to Keystone" in res.stderr
-print("jam_handoff fixture checks passed")
+# Color: store pages are key pages in the crawl sample (COLOR.md)
+store = ["https://s.io/terms", "https://s.io/collections/cat-lovers", "https://s.io/about", "https://s.io/x",
+         "https://s.io/tags/fishing-dad", "https://s.io/shop/mugs", "https://s.io/gifts/for-dad"]
+order = sc.crawl_order(store)
+assert set(order[:4]) == {"https://s.io/collections/cat-lovers", "https://s.io/tags/fishing-dad",
+                          "https://s.io/shop/mugs", "https://s.io/gifts/for-dad"}, order
+print("color store crawl order checks passed")

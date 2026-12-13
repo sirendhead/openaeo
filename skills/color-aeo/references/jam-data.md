@@ -2,6 +2,8 @@
 
 Numbers from Jam's own audits. Use them to explain what a result means and where to look first. Always say where a number comes from ("in Jam's audits…"), and never present them as the user's own results.
 
+Color note: Jam wrote the original OpenAEO, and these numbers come from its audits of B2B, devtool and app brands, not print-on-demand stores. Kept as attributed reference data only. Gift and fashion answers may lean on different sources (Pinterest, gift guides, marketplace listings), so check the store's own answers before assuming the same pattern.
+
 ## Where AI gets its answers
 
 From 267 answers Jam collected on 27 Nov 2026 (ChatGPT, Gemini and Google AI Mode, 89 category questions, 55 B2B and devtool brands):

@@ -2,6 +2,8 @@
 
 Visibility without signups is a chart, not a channel. Set up these, roughly in order of effort.
 
+For a Color store, read "signup" and "demo" below as **order**: the conversion event is a completed purchase (GA4 `purchase`), and the "how did you hear about us" question goes on the checkout or order confirmation page. Ask the store operator which analytics the store already has before suggesting a change; changing tracking on a live store is the operator's call.
+
 ## 1. AI referral traffic
 
 Visits that come from AI assistants carry a referrer from their sites. Track these domains: `chatgpt.com`, `chat.openai.com`, `perplexity.ai`, `gemini.google.com`, `copilot.microsoft.com`, `claude.ai`.
