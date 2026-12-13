@@ -18,6 +18,18 @@ Draft into `aeo/fixes/`, one file per fix, named after the action (`01-vs-keysto
 
 **Docs and changelog.** A changelog page with dates, so "does X support Y" gets a current answer. Update docs pages where AI answers or coding agents used outdated information (Step 4 and Step 7).
 
+## Page types for a POD store
+
+These come first for a Color store; the SaaS page types above apply only where they fit (an "alternatives to Redbubble" page, honest and with real numbers, is one).
+
+**Gift guide for one person or occasion.** Title is the buyer's question ("Gifts for a dad who loves fishing"). The first two sentences answer it, then 8 to 20 of the store's real products for that person, each with one line on why it fits, the price, and the shipping time to the main market. One guide per occasion or person from the prompt set where the store lost.
+
+**Collection or tag page intro.** For each niche where the store lost (a pet, a hobby, a fandom the store may legally sell), a short intro at the top of that collection or tag page: who it's for, what's in it, price range, shipping time. Below the products, 3 to 5 questions buyers actually ask about that niche, answered plainly. Never reuse the same text across tags.
+
+**Product page facts.** Material, fit and sizes, print method, care, shipping time and returns as text on the page, so "is <store> good quality" and "how long does it take" get the store's own answer.
+
+**Shipping, returns and about pages.** One clear page each, with real numbers and the business behind the store. These answer "is <store> legit", which buyers ask about every small shop.
+
 ## Edits to existing pages
 
 - **Pages AI cites without recommending the brand:** add what's missing for a recommendation: who it's for, a clear answer to the question, prices, a comparison.
@@ -29,7 +41,8 @@ Draft into `aeo/fixes/`, one file per fix, named after the action (`01-vs-keysto
 - **Correction request** to a third-party site with a wrong fact: what's wrong, the correct fact, a link to the page that proves it, one line on why it matters to their readers. Under 100 words.
 - **List inclusion request** to the author of a "best X" list that names competitors: why the brand fits their criteria, one fact that makes it different, a link. Under 100 words. Expect most to be ignored or to ask for payment; say so to the user.
 - **Reddit or forum reply** in a thread that AI cites: only where the brand genuinely answers the question, written as a useful answer, with the affiliation stated plainly ("I work on X"). Never pretend not to be affiliated, never use fake accounts.
-- **Profile updates:** the exact text to paste into G2, Capterra, GitHub, Crunchbase and LinkedIn so the one-line description matches everywhere.
+- **Profile updates:** the exact text to paste into the profiles AI reads, so the one-line description matches everywhere. For a SaaS brand: G2, Capterra, GitHub, Crunchbase and LinkedIn. For a Color store: Trustpilot, Google Business Profile (if the store has one), Facebook, Instagram, Pinterest and TikTok.
+- **Review replies:** a short, factual reply to an old review that AI quotes with outdated facts (old shipping time, old returns policy). Drafts only; the store team posts them.
 
 ## Review checklist (run on every draft)
 

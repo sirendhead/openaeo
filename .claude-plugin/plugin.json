@@ -1,11 +1,11 @@
 {
-  "name": "openaeo",
-  "version": "1.2.1",
-  "description": "OpenAEO: a free AI search (AEO) audit for your product. Finds the questions buyers ask AI, who gets recommended instead of you, what AI gets wrong, and what to fix.",
+  "name": "color-aeo",
+  "version": "1.2.1-color.1",
+  "description": "Color AEO: an AI search (AEO) audit for a Color print-on-demand store, adapted from OpenAEO. Finds the questions buyers ask AI, which shops get recommended instead, what AI gets wrong about the store, and what to fix; report in Vietnamese.",
   "author": {
-    "name": "Jam",
-    "url": "https://www.spreadjam.com"
+    "name": "Color (sirendhead)",
+    "url": "https://github.com/sirendhead/openaeo"
   },
-  "homepage": "https://github.com/wespreadjam/openaeo",
+  "homepage": "https://github.com/sirendhead/openaeo",
   "license": "MIT"
 }

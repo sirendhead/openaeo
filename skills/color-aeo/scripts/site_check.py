@@ -2,6 +2,7 @@
 """Free technical AEO checks for one domain. Standard library only.
 
 Usage: python3 site_check.py example.com [--pricing /pricing] [--out aeo/site-check.json]
+For a Color store: --pricing /products/<handle> --crawl 10 (the store operator runs it).
 """
 import argparse
 import gzip
@@ -55,7 +56,8 @@ CDN_CAVEAT = ("The CDN test sends each crawler's user agent from your own IP add
 
 # Crawl sampling: pages buyers and AI care about first, boilerplate pages last.
 KEY_PAGE = re.compile(r"/(pricing|plans?|blogs?|articles|resources|learn|docs?|documentation|guides?|compare|comparisons?|vs|alternatives?|"
-                      r"products?|features?|solutions?|platform|integrations?|use-cases?|customers?)(/|$|-)|-vs-|-alternatives?(/|$)")
+                      r"products?|features?|solutions?|platform|integrations?|use-cases?|customers?|"
+                      r"collections?|tags?|shop|gifts?)(/|$|-)|-vs-|-alternatives?(/|$)")  # Color: store pages
 BOILERPLATE = re.compile(r"/(terms|tos|privacy|legal|cookies?|careers|jobs|security|trust|our-team|team|about|about-us|"
                          r"company|imprint|impressum|gdpr|dpa|accessibility|press|brand|contact)(/|$|[-.])")
 

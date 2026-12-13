@@ -1,14 +1,14 @@
 {
-  "name": "jam",
-  "description": "Free AEO skills from the team at Jam (spreadjam.com)",
-  "owner": { "name": "Jam", "url": "https://www.spreadjam.com" },
+  "name": "color-aeo",
+  "description": "Color AEO: AI search audit for Color print-on-demand stores, adapted from OpenAEO (MIT)",
+  "owner": { "name": "Color (sirendhead)", "url": "https://github.com/sirendhead/openaeo" },
   "plugins": [
     {
-      "name": "openaeo",
+      "name": "color-aeo",
       "source": "./",
-      "description": "OpenAEO: a free AI search (AEO) audit for your product. Finds the questions buyers ask AI, who gets recommended instead of you, what AI gets wrong, and what to fix.",
+      "description": "Color AEO: an AI search (AEO) audit for a Color print-on-demand store, adapted from OpenAEO. Finds the questions buyers ask AI, which shops get recommended instead, what AI gets wrong about the store, and what to fix; report in Vietnamese.",
       "license": "MIT",
-      "homepage": "https://github.com/wespreadjam/openaeo"
+      "homepage": "https://github.com/sirendhead/openaeo"
     }
   ]
 }
